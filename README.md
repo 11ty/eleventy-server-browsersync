@@ -2,9 +2,12 @@
 
 # eleventy-server-browsersync 🕚⚡️🎈🐀
 
+> [!WARNING]
+> This package is deprecated and no longer maintained. See the [Browsersync docs](https://www.11ty.dev/docs/server-browsersync/) for a simple workaround using `browser-sync` directly.
+
 A server plugin to use [Browsersync](https://browsersync.io/) with Eleventy 2.0+.
 
-## ➡ [Documentation: Swap back to Browsersync](https://www.11ty.dev/docs/watch-serve/#swap-back-to-browsersync)
+## ➡ [Documentation: Swap back to Browsersync](https://www.11ty.dev/docs/server-browsersync/)
 
 - Please star [Eleventy on GitHub](https://github.com/11ty/eleventy/)!
 - Follow us on Twitter [@eleven_ty](https://twitter.com/eleven_ty)
