@@ -1,9 +1,9 @@
+> [!WARNING]
+> This package is deprecated and no longer maintained. See the [Browsersync docs](https://www.11ty.dev/docs/server-browsersync/) for a simple workaround using `browser-sync` directly.
+
 <p align="center"><img src="https://www.11ty.dev/img/logo-github.svg" width="200" height="200" alt="11ty Logo"></p>
 
 # eleventy-server-browsersync 🕚⚡️🎈🐀
-
-> [!WARNING]
-> This package is deprecated and no longer maintained. See the [Browsersync docs](https://www.11ty.dev/docs/server-browsersync/) for a simple workaround using `browser-sync` directly.
 
 A server plugin to use [Browsersync](https://browsersync.io/) with Eleventy 2.0+.
 
