@@ -15,6 +15,10 @@ updates:
     allow:
       - dependency-type: "production"
     assignees: [zachleat]
+    groups:
+      npm:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   # - package-ecosystem: github-actions
   #   directories: [".github/workflows/**"]
